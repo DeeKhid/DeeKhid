@@ -6,8 +6,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=C175FF&lines=Fullstack+developer)](https://git.io/typing-svg)
 
 ## :woman_technologist: About Me:
-My name is Dee. I'm 17 years old. I want to win the PROD'26 Olympiad and stydy Central University.
-
+My name is Dee. I'm 17 years old. I love chebupeli
 <div id="badges">
   <a href="https://t.me/DeeKhid">
     <img src="https://img.shields.io/badge/Telegramm-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
